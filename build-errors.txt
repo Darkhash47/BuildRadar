@@ -1,3 +1,9 @@
+Fri Dec 11 07:38:03 UTC 2026
+key check (expected: 3516 chars, 2636 bytes, sha a0c8a1379c80)
+secret chars: 3396
+file bytes: 2547
+file sha: 34e3cf02910d
+
 FAILURE: Build failed with an exception.
 
 * What went wrong:
