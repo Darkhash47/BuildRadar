@@ -1,0 +1,88 @@
+name: Build APK
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Unpack uploaded zip
+        run: |
+          shopt -s nullglob
+          zips=(*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "no zip, skip"; exit 0; fi
+          mkdir -p "$RUNNER_TEMP/src"
+          unzip -o -q "${zips[0]}" -d "$RUNNER_TEMP/src"
+          src="$RUNNER_TEMP/src"
+          [ -d "$src/app" ] || src="$(dirname "$(find "$RUNNER_TEMP/src" -maxdepth 3 -type d -name app | head -1)")"
+          rm -rf "$src/.github"
+          cp -a "$src/." .
+          git rm -q --cached "${zips[@]}" || true
+          rm -f "${zips[@]}"
+          git add -A
+          git commit -q -m "Unpack project files"
+          git push
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Decode signing key
+        run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/release.keystore"
+
+      - name: Build
+        env:
+          KEYSTORE_FILE: ${{ runner.temp }}/release.keystore
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          set -o pipefail
+          ./gradlew assembleRelease --no-daemon 2>&1 | tee "$RUNNER_TEMP/build.log"
+          cp app/build/outputs/apk/release/app-release.apk BuildRadar.apk
+          echo "VERSION=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)" >> "$GITHUB_ENV"
+
+      - name: Save errors
+        if: failure()
+        run: |
+          grep -E "^e: |error:|FAILURE|What went wrong" -A3 "$RUNNER_TEMP/build.log" | head -80 > build-errors.txt || true
+          git pull -q || true
+          git add build-errors.txt
+          git commit -q -m "Build errors" && git push || true
+
+      - name: Clean errors file
+        run: |
+          if [ -f build-errors.txt ]; then git pull -q; git rm -q build-errors.txt; git commit -q -m "Build ok"; git push; fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BuildRadar-${{ env.VERSION }}
+          path: BuildRadar.apk
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VERSION }}-build${{ github.run_number }}
+          name: BuildRadar ${{ env.VERSION }} (build ${{ github.run_number }})
+          files: BuildRadar.apk
+          make_latest: true
