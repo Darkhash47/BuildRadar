@@ -411,7 +411,7 @@ class MainActivity : Activity() {
             setPadding(dp(20), dp(14), dp(10), dp(12))
         }
         val brand = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        brand.addView(text(big(17f), p.fg, tfDisplay).apply { text = "BUILDRADAR" })
+        brand.addView(text(big(14f), p.fg, tfDisplay).apply { text = "HACKATHON RADAR"; maxLines = 1 })
         statusView = label(9f, p.fg3).apply { setPadding(0, dp(6), 0, 0) }
         brand.addView(statusView)
         bar.addView(brand, llp(0, WRAP, 1f))
@@ -706,7 +706,7 @@ class MainActivity : Activity() {
             ""
         }
         col.addView(label(8.5f, p.fg3).apply {
-            text = "BUILDRADAR v$ver · DEVPOST · DOU"
+            text = "HACKATHON RADAR v$ver · DEVPOST · DOU"
             setPadding(0, dp(24), 0, 0)
         })
         return col
@@ -1634,7 +1634,7 @@ class MainActivity : Activity() {
             setOnClickListener { onClick() }
         }
         card.addView(text(11f, pal.fg, tfDisplay).apply {
-            text = "BUILD"
+            text = "RADAR"
             setPadding(dp(10), dp(10), dp(10), 0)
         })
         card.addView(View(this).apply { setBackgroundColor(pal.panel) }, llp(MATCH, dp(22)).apply { topMargin = dp(8) })
@@ -1662,7 +1662,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(16), dp(14), dp(16), dp(14))
         }
-        top.addView(text(14f, pal.fg, tfDisplay).apply { text = "BUILDRADAR" })
+        top.addView(text(11f, pal.fg, tfDisplay).apply { text = "HACKATHON RADAR"; maxLines = 1 })
         top.addView(text(9.5f, pal.fg2, tfMed).apply {
             text = "/  " + L.t("tagline").uppercase(L.locale)
             letterSpacing = 0.08f
@@ -2003,8 +2003,8 @@ class MainActivity : Activity() {
             })
 
             sectionTitle(c, L.t("about"))
-            c.addView(text(big(22f), p.fg, tfDisplay).apply {
-                text = "BUILDRADAR"
+            c.addView(text(big(19f), p.fg, tfDisplay).apply {
+                text = "HACKATHON RADAR"
                 setPadding(dp(20), dp(18), dp(20), 0)
             })
             c.addView(text(14f, p.fg2, tfBody).apply {

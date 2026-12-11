@@ -174,7 +174,7 @@ object Widget {
         val h = list.firstOrNull()
 
         if (h == null) {
-            rv.setTextViewText(R.id.w_label, "BUILDRADAR")
+            rv.setTextViewText(R.id.w_label, "HACKATHON RADAR")
             rv.setImageViewBitmap(R.id.w_count, textBitmap(ctx, "--", pal.onPanel, size))
             rv.setTextViewText(R.id.w_title, L.t("w_empty"))
             if (kind != Kind.SMALL) {

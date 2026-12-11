@@ -81,7 +81,7 @@ data class Hack(
 }
 
 object Net {
-    private const val UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36 BuildRadar/1.0"
+    private const val UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36 HackathonRadar/1.0"
 
     fun get(url: String, accept: String = "*/*"): String {
         val conn = URL(url).openConnection() as HttpURLConnection

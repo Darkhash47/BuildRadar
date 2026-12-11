@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "BuildRadar"
+rootProject.name = "HackathonRadar"
 include(":app")

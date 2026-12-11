@@ -42,7 +42,7 @@ object Images {
             val conn = URL(url).openConnection() as HttpURLConnection
             conn.connectTimeout = 10000
             conn.readTimeout = 15000
-            conn.setRequestProperty("User-Agent", "BuildRadar/1.0")
+            conn.setRequestProperty("User-Agent", "HackathonRadar/1.0")
             try {
                 if (conn.responseCode != 200) return null
                 val b = conn.inputStream.use { it.readBytes() }

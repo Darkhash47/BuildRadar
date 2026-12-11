@@ -110,7 +110,7 @@ object L {
         "hidden_toast" to listOf("Скрыто. Вернуть можно в настройках", "Приховано. Повернути можна в налаштуваннях", "Hidden. Restore it in Settings"),
         "no_calendar" to listOf("Не найдено приложение календаря", "Не знайдено застосунок календаря", "No calendar app found"),
         "no_link" to listOf("Не удалось открыть ссылку", "Не вдалося відкрити посилання", "Couldn't open the link"),
-        "shared_from" to listOf("BuildRadar by Sen_txl", "BuildRadar by Sen_txl", "BuildRadar by Sen_txl"),
+        "shared_from" to listOf("Hackathon Radar by Sen_txl", "Hackathon Radar by Sen_txl", "Hackathon Radar by Sen_txl"),
 
         "e_loading_t" to listOf("Собираем хакатоны", "Збираємо хакатони", "Collecting hackathons"),
         "e_loading_s" to listOf("Загружаем Devpost и DOU, это займёт несколько секунд", "Завантажуємо Devpost і DOU, це займе кілька секунд", "Loading Devpost and DOU, this takes a few seconds"),
@@ -180,9 +180,9 @@ object L {
         "notif_denied" to listOf("Уведомления выключены. Разрешите их в настройках Android", "Сповіщення вимкнені. Дозвольте їх у налаштуваннях Android", "Notifications are off. Allow them in Android settings"),
         "widget" to listOf("Виджеты", "Віджети", "Widgets"),
         "widget_hint" to listOf(
-            "Три виджета: мини (2×1), обычный (4×2) и список (4×3). Они показывают избранные хакатоны по очереди, а если избранного нет, то ближайшие дедлайны. Долгое нажатие на главном экране, затем «Виджеты» и BuildRadar.",
-            "Три віджети: міні (2×1), звичайний (4×2) і список (4×3). Вони показують обрані хакатони по черзі, а якщо обраного немає, то найближчі дедлайни. Довге натискання на головному екрані, потім «Віджети» і BuildRadar.",
-            "Three widgets: mini (2×1), regular (4×2) and list (4×3). They show your saved hackathons in order, or the nearest deadlines if nothing is saved. Long-press the home screen, then Widgets and BuildRadar."
+            "Три виджета: мини (2×1), обычный (4×2) и список (4×3). Они показывают избранные хакатоны по очереди, а если избранного нет, то ближайшие дедлайны. Долгое нажатие на главном экране, затем «Виджеты» и Hackathon Radar.",
+            "Три віджети: міні (2×1), звичайний (4×2) і список (4×3). Вони показують обрані хакатони по черзі, а якщо обраного немає, то найближчі дедлайни. Довге натискання на головному екрані, потім «Віджети» і Hackathon Radar.",
+            "Three widgets: mini (2×1), regular (4×2) and list (4×3). They show your saved hackathons in order, or the nearest deadlines if nothing is saved. Long-press the home screen, then Widgets and Hackathon Radar."
         ),
         "w_empty" to listOf("Нет хакатонов", "Немає хакатонів", "No hackathons"),
         "w_more" to listOf("+ ещё %d в очереди", "+ ще %d у черзі", "+ %d more in queue"),
@@ -197,9 +197,9 @@ object L {
         ),
         "about" to listOf("О приложении", "Про застосунок", "About"),
         "about_text" to listOf(
-            "BuildRadar собирает хакатоны с Devpost и украинские события с DOU в одном месте. Последний список хранится на устройстве и открывается без интернета.",
-            "BuildRadar збирає хакатони з Devpost та українські події з DOU в одному місці. Останній список зберігається на пристрої та відкривається без інтернету.",
-            "BuildRadar collects hackathons from Devpost and Ukrainian events from DOU in one place. The last list is stored on your device and works offline."
+            "Hackathon Radar собирает хакатоны с Devpost и украинские события с DOU в одном месте. Последний список хранится на устройстве и открывается без интернета.",
+            "Hackathon Radar збирає хакатони з Devpost та українські події з DOU в одному місці. Останній список зберігається на пристрої та відкривається без інтернету.",
+            "Hackathon Radar collects hackathons from Devpost and Ukrainian events from DOU in one place. The last list is stored on your device and works offline."
         ),
         "tip" to listOf(
             "Долгое нажатие на хакатон открывает быстрые действия. Потяните список вниз, чтобы обновить.",

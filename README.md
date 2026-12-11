@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/banner.png" alt="BuildRadar" width="100%">
+  <img src="docs/banner.png" alt="Hackathon Radar" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Darkhash47/BuildRadar/releases/latest"><img src="https://img.shields.io/badge/download-APK-0F3B3D?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"></a>
+  <a href="https://github.com/Darkhash47/HackathonRadar/releases/latest"><img src="https://img.shields.io/badge/download-APK-0F3B3D?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"></a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-7D1116?style=for-the-badge" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/Kotlin-2.0-141414?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/github/v/release/Darkhash47/BuildRadar?style=for-the-badge&color=0F3B3D&label=release" alt="Latest release">
+  <img src="https://img.shields.io/github/v/release/Darkhash47/HackathonRadar?style=for-the-badge&color=0F3B3D&label=release" alt="Latest release">
 </p>
 
 <p align="center">
@@ -18,14 +18,14 @@
 
 ## // About
 
-**BuildRadar** collects upcoming hackathons from [Devpost](https://devpost.com/hackathons), the largest hackathon platform, and Ukrainian hackathons and CTFs from the [DOU](https://dou.ua/calendar/) events calendar. You see what is open right now, what starts soon, the deadline, the prize pool, the themes and how many people have joined.
+**Hackathon Radar** collects upcoming hackathons from [Devpost](https://devpost.com/hackathons), the largest hackathon platform, and Ukrainian hackathons and CTFs from the [DOU](https://dou.ua/calendar/) events calendar. You see what is open right now, what starts soon, the deadline, the prize pool, the themes and how many people have joined.
 
 The app has no backend, no ads and no trackers. It reads the sources directly from your phone, and the last list is stored on the device, so it also works offline.
 
 ## // Download
 
-1. Open the [latest release](https://github.com/Darkhash47/BuildRadar/releases/latest).
-2. Download `BuildRadar.apk` from the **Assets** section.
+1. Open the [latest release](https://github.com/Darkhash47/HackathonRadar/releases/latest).
+2. Download `HackathonRadar.apk` from the **Assets** section.
 3. Open the file and allow installation from this source.
 
 ## // Features
@@ -58,16 +58,16 @@ The app has no backend, no ads and no trackers. It reads the sources directly fr
 ## // Design preview
 
 <p align="center">
-  <img src="docs/mockup.png" alt="BuildRadar main screen" width="380">
+  <img src="docs/mockup.png" alt="Hackathon Radar main screen" width="380">
 </p>
 
 ## // Widgets
 
 | Widget | Size | What it shows |
 |---|---|---|
-| BuildRadar · mini | 2×1 | Countdown to the next saved hackathon |
-| BuildRadar | 4×2 | The next saved hackathon with a large countdown, then the next ones as far as the height allows |
-| BuildRadar · list | 4×3 | The next saved hackathon and up to four more |
+| Hackathons · mini | 2×1 | Countdown to the next saved hackathon |
+| Hackathon Radar | 4×2 | The next saved hackathon with a large countdown, then the next ones as far as the height allows |
+| Hackathons · list | 4×3 | The next saved hackathon and up to four more |
 
 The queue is ordered by the next important moment: the start date for upcoming hackathons and the deadline for open ones. If nothing is saved, the widgets show the nearest deadlines.
 
@@ -96,7 +96,7 @@ app/src/main/java/ua/buildradar/
 
 ## // Build from source
 
-Every push to `main` builds a signed APK with GitHub Actions and publishes it to [Releases](https://github.com/Darkhash47/BuildRadar/releases). To build locally, open the project in Android Studio or run `./gradlew assembleRelease`.
+Every push to `main` builds a signed APK with GitHub Actions and publishes it to [Releases](https://github.com/Darkhash47/HackathonRadar/releases). To build locally, open the project in Android Studio or run `./gradlew assembleRelease`.
 
 ## // Built with
 
@@ -113,10 +113,10 @@ Every push to `main` builds a signed APK with GitHub Actions and publishes it to
   </tr>
 </table>
 
-Ideas and bug reports: open an [Issue](https://github.com/Darkhash47/BuildRadar/issues).
+Ideas and bug reports: open an [Issue](https://github.com/Darkhash47/HackathonRadar/issues).
 
 ## // Credits
 
 © 2026 Sen_txl (Darkhash47)
 
-Hackathon data comes from [Devpost](https://devpost.com) and [DOU](https://dou.ua). BuildRadar is not affiliated with either. The fonts are distributed under the SIL Open Font License 1.1 ([docs/FONTS-LICENSE.txt](docs/FONTS-LICENSE.txt)).
+Hackathon data comes from [Devpost](https://devpost.com) and [DOU](https://dou.ua). Hackathon Radar is not affiliated with either. The fonts are distributed under the SIL Open Font License 1.1 ([docs/FONTS-LICENSE.txt](docs/FONTS-LICENSE.txt)).
