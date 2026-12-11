@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F3B3D"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:id="@+id/w_label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium" android:letterSpacing="0.08" android:maxLines="1" android:textSize="10sp" />
+
+    <ImageView android:id="@+id/w_count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:adjustViewBounds="true" android:contentDescription="@null" android:scaleType="fitStart" />
+
+    <TextView android:id="@+id/w_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:ellipsize="end" android:fontFamily="sans-serif-condensed-medium"
+        android:maxLines="1" android:textSize="17sp" />
+
+    <TextView android:id="@+id/w_bar" android:layout_width="24dp" android:layout_height="2dp" android:layout_marginTop="6dp" />
+
+    <TextView android:id="@+id/w_meta" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+
+    <TextView android:id="@+id/w_div" android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginTop="10dp" android:layout_marginBottom="3dp" android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/w_row1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:visibility="gone">
+        <TextView android:id="@+id/w_row1_date" android:layout_width="56dp" android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+        <TextView android:id="@+id/w_row1_title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:ellipsize="end" android:fontFamily="sans-serif" android:maxLines="1" android:textSize="13sp" />
+        <TextView android:id="@+id/w_row1_left" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/w_row2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:visibility="gone">
+        <TextView android:id="@+id/w_row2_date" android:layout_width="56dp" android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+        <TextView android:id="@+id/w_row2_title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:ellipsize="end" android:fontFamily="sans-serif" android:maxLines="1" android:textSize="13sp" />
+        <TextView android:id="@+id/w_row2_left" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/w_row3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:visibility="gone">
+        <TextView android:id="@+id/w_row3_date" android:layout_width="56dp" android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+        <TextView android:id="@+id/w_row3_title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:ellipsize="end" android:fontFamily="sans-serif" android:maxLines="1" android:textSize="13sp" />
+        <TextView android:id="@+id/w_row3_left" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/w_row4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:visibility="gone">
+        <TextView android:id="@+id/w_row4_date" android:layout_width="56dp" android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+        <TextView android:id="@+id/w_row4_title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:ellipsize="end" android:fontFamily="sans-serif" android:maxLines="1" android:textSize="13sp" />
+        <TextView android:id="@+id/w_row4_left" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/w_more" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:textSize="10sp"
+        android:visibility="gone" />
+</LinearLayout>

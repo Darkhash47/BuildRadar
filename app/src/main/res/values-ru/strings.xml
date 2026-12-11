@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_small_name">BuildRadar · мини</string>
+    <string name="widget_list_name">BuildRadar · список</string>
+    <string name="widget_desc">Ближайший избранный хакатон с отсчётом</string>
+    <string name="widget_small_desc">Отсчёт до ближайшего избранного хакатона</string>
+    <string name="widget_list_desc">Избранные хакатоны по очереди</string>
+</resources>

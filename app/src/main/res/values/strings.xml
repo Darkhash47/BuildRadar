@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BuildRadar</string>
+    <string name="widget_small_name">BuildRadar · mini</string>
+    <string name="widget_list_name">BuildRadar · list</string>
+    <string name="widget_desc">Next saved hackathon with a countdown</string>
+    <string name="widget_small_desc">Countdown to the next saved hackathon</string>
+    <string name="widget_list_desc">Saved hackathons in order</string>
+</resources>
