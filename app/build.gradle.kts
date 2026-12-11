@@ -22,9 +22,11 @@ android {
         create("release") {
             if (releaseKeystore != null) {
                 storeFile = file(releaseKeystore)
-                storePassword = System.getenv("KEYSTORE_PASSWORD")
-                keyAlias = System.getenv("KEY_ALIAS")
-                keyPassword = System.getenv("KEY_PASSWORD")
+                // PKCS12 key uses the same password as the store
+                val pass = System.getenv("KEYSTORE_PASSWORD").orEmpty().trim()
+                storePassword = pass
+                keyAlias = System.getenv("KEY_ALIAS").orEmpty().trim()
+                keyPassword = pass
             }
         }
     }
