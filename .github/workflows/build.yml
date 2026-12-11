@@ -50,12 +50,12 @@ jobs:
         env:
           KS_B64: ${{ secrets.KEYSTORE_BASE64 }}
         run: |
-          printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=' | base64 -d > "$RUNNER_TEMP/release.keystore" || true
+          out="$RUNNER_TEMP/release.keystore"
+          printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=' | base64 -d > "$out" || true
           {
-            echo "key check (expected: 3516 chars, 2636 bytes, sha a0c8a1379c80)"
-            echo "secret chars: $(printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=' | wc -c)"
-            echo "file bytes: $(wc -c < "$RUNNER_TEMP/release.keystore")"
-            echo "file sha: $(sha256sum "$RUNNER_TEMP/release.keystore" | cut -c1-12)"
+            echo "key check (expected: 2636 bytes, sha a0c8a1379c80)"
+            echo "file bytes: $(wc -c < "$out")"
+            echo "file sha: $(sha256sum "$out" | cut -c1-12)"
             echo
           } > "$RUNNER_TEMP/keycheck.txt"
           cat "$RUNNER_TEMP/keycheck.txt"
@@ -70,7 +70,7 @@ jobs:
           chmod +x gradlew
           set -o pipefail
           ./gradlew assembleRelease --no-daemon 2>&1 | tee "$RUNNER_TEMP/build.log"
-          cp app/build/outputs/apk/release/app-release.apk BuildRadar.apk
+          cp app/build/outputs/apk/release/app-release.apk HackathonRadar.apk
           echo "VERSION=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)" >> "$GITHUB_ENV"
 
       - name: Save errors
@@ -87,13 +87,13 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: BuildRadar-${{ env.VERSION }}
-          path: BuildRadar.apk
+          name: HackathonRadar-${{ env.VERSION }}
+          path: HackathonRadar.apk
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ env.VERSION }}-build${{ github.run_number }}
-          name: BuildRadar ${{ env.VERSION }} (build ${{ github.run_number }})
-          files: BuildRadar.apk
+          name: Hackathon Radar ${{ env.VERSION }} (build ${{ github.run_number }})
+          files: HackathonRadar.apk
           make_latest: true
